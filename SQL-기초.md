@@ -30,7 +30,7 @@ from sqlallchemy import create_engine, Column, Integer, String #객체생성방�
 -HTML 웹페이지 문서에 삽입도 가능하다-
 <PHP + MySQL사용예시>
 
-$nn = new mysqli("localhost", "user", "password", "datanase");
+$nn = new mysqli("localhost", "user", "password", "database");
 
 # SELECT 문으로 질의를 처리하는 방식 
 
@@ -38,5 +38,11 @@ SELECT 칼럼명(s) FROM 테이블명
 
 (가져오는 속성 값들이 많을 경우) 
 SELECT 칼럼명1, 칼럼명2, 칼럼명... From 테이블명 
+
+# 비절차적 언어 :SQL은 비절차적인 언어이다.
+
+어떻게 가져올 지가 아니라 어떤 데이터를 원할지 기술하기 때문.
+
+# 절차적 언어
 
 # 집계 함수, Group by 정렬 
